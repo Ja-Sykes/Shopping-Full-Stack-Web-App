@@ -1,0 +1,24 @@
+body{
+    background-color: #DFDFDF;
+}
+
+/* COLORS I will be using:
+#DFDFDF - light gray (background)
+#1D4ED8 - blue (buttons, links)
+#F59E0B - orange (highlights)
+#111827 - dark gray (text)
+#10B981 - green (success messages)
+*/
+
+
+#landing-page-bg {
+    background-image: url('/images/wp6141095-anime-itachi-uchiha-cool-wallpapers.jpg');
+    background-size:cover ;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
